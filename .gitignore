@@ -1,0 +1,41 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+.venv/
+venv/
+env/
+.env
+
+# Credentials & local state (NEVER commit)
+client_secret.json
+token.json
+uploaded.json
+*.tmp
+
+# Media & generated assets
+*.mp4
+*.mkv
+*.avi
+*.mov
+*.mp3
+*.wav
+*.png
+*.jpg
+*.jpeg
+outputs/
+Author/
+music_main/
+musics/
+music_filter/
+music_download/
+result/
+thumbnails/
+fallback_videos/
+thumbnail/
+
+# OS / IDE
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/

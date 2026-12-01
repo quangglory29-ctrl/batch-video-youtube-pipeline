@@ -1,0 +1,12 @@
+{
+  "CategoryA": [
+    {
+      "name": "Item 01",
+      "prio": 1
+    },
+    {
+      "name": "Item 02",
+      "prio": 2
+    }
+  ]
+}
